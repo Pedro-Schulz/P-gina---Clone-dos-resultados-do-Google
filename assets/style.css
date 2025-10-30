@@ -1,0 +1,364 @@
+/* ===================================================================
+                                BASE
+=================================================================== */
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Open Sans', sans-serif;
+    color: #1f1f1f;
+}
+
+img[src^="assets"] {
+    width: auto;
+}
+
+/* ===================================================================
+                               HEADER
+=================================================================== */
+header {
+    width: 100%;
+    height: 17vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom: solid 1px #dadce0;
+    margin-top: 7px;
+}
+
+.logo {
+    height: 30px;
+    margin: 0 50px 0 60px;
+}
+
+.perfil {
+    height: 48px;
+    margin: 0 26px 0 auto;
+}
+
+/* ===================================================================
+                              SEÇÕES
+=================================================================== */
+section {
+    margin: 0 0 0 230px;
+    width: 652px;
+    height: auto;
+}
+
+/* INÍCIO */
+.inicio {
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+}
+
+/* CATEGORIAS */
+.categorias {
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    margin: 0 0 0 440px;
+}
+
+h5 {
+    color: #70757a;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.categorias_txt:hover {
+    color: var(--YLNNHc);
+}
+
+/* CAMPO DE BUSCA */
+.campo {
+    width: 110vh;
+    height: 50px;
+    border: solid 1px #dadce0;
+    border-radius: 26px;
+    box-shadow: 0px 3px 10px 0px rgba(31, 31, 31, 0.08);
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+}
+
+.campo:hover {
+    box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+    border-color: #dfe1e5;
+}
+
+.search {
+    height: 100%;
+    width: 430px;
+    margin-left: 20px;
+    background-color: transparent;
+    outline: 0;
+    border: none;
+    font-size: 15px;
+}
+
+.search::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.op_pesquisa {
+    height: 34px;
+    width: auto;
+    margin: auto 17px auto auto;
+}
+
+.clear-btn {
+    color: var(--bbQxAb);
+    font-size: 15px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    margin-top: 14px;
+}
+
+.hr_search {
+    color: #dadce0;
+    margin: 5px 0;
+}
+
+/* ===================================================================
+                             NOTÍCIAS E VÍDEOS
+=================================================================== */
+.noticia {
+    width: 650px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    margin-top: 32px;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.topo_not {
+    display: flex;
+    width: 100%;
+    height: 38px;
+    align-items: center;
+}
+
+img[alt="Perfil"] {
+    height: 28px;
+    cursor: pointer;
+}
+
+.links_not {
+    margin-left: 8px;
+    display: flex;
+    gap: 0;
+    align-items: flex-start;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.site_not {
+    font-size: 14px;
+    padding: 0;
+    margin: 0;
+}
+
+.link_not {
+    font-size: 12px;
+    padding: 0;
+    margin: 0;
+    color: #4d5156;
+}
+
+/* LINKS */
+a {
+    color: #1a0dab;
+    font-size: 18px;
+    margin: 0;
+    padding: 5px 0;
+    width: 550px;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;   
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    cursor: pointer;
+}
+
+.videos a {
+    font-size: 16px;
+}
+
+a:visited {
+    color: #681da8;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* DESCRIÇÃO DA NOTÍCIA */
+.desc_not {
+    font-size: 14px;
+    color: #4d5156;
+    justify-self: flex-start;
+    margin: 0;
+    padding: 0;
+    width: 650px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;   
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* CONTEÚDO DE VÍDEOS */
+.videos {
+    height: auto;
+    width: 650px;
+    display: flex;
+    flex-direction: column;
+}
+
+.video {
+    border-bottom: solid 1px #dadce0;
+}
+
+.title_vid {
+    font-size: 22px;
+    line-height: 28px;
+    margin-top: 30px;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;   
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+img[src*="Capa"] {
+    height: 90px;
+    width: 152px;
+    border-radius: 10px;
+    margin: 10px 0 10px 0;
+}
+
+.canal,
+.tempo {
+    font-size: 14px;
+    color: #4d5156;
+    margin: 0;
+    padding: 0;
+}
+
+.conteudo_vid {
+    display: flex;
+    flex-direction: column;
+    margin: 3px 0 0 6px;
+}
+
+.alinhamento_vid {
+    display: flex;
+    flex-direction: row;
+}
+
+.baixo_vid {
+    margin-top: auto;
+    margin-bottom: 12px;
+}
+
+/* OPÇÕES */
+.op {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 50px;
+}
+
+.cont_op {
+    display: flex;
+    flex-direction: row;
+}
+
+.esq_op,
+.dir_op {
+    display: flex;
+    flex-direction: column;
+}
+
+.title_op {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 28px;
+    margin: 35px 0 10px 0;
+}
+
+/* BOTÕES */
+.buttons_div {
+    background-color: #dfe1e5;
+    height: 54px;
+    width: 293px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    border-radius: 10px;
+}
+
+button[type$="pre;"] {
+    font-size: 16px;
+    border: none;
+    box-shadow: none;
+    background-color: transparent;
+    height: 50px;
+    width: 240px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.buttons_div:hover {
+    background-color: #d2d2d2;
+}
+
+.esq_op {
+    margin: 0 13px 0 16px;
+}
+
+.lupa_op {
+    height: 27px;
+    width: auto;
+}
+
+/* ===================================================================
+                              MEDIA QUERIES
+=================================================================== */
+@media (max-width: 1024px) {
+    section {
+        margin-left: 50px;
+    }
+    .categorias {
+        margin: 0;
+        justify-content: center;
+    }
+    .logo {
+        margin: 0 20px;
+        height: 20px;
+    }
+    .perfil {
+        height: 40px;
+        margin: 0;
+    }
+    .campo {
+        width: 95vh;
+        margin-right: 40px;
+    }
+}
+
+@media (max-width: 700px) {
+    .categorias {
+        margin-left: 110px;
+    }
+    h5 {
+        font-size: 12px;
+    }
+}
